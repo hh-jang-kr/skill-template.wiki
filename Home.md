@@ -1,5 +1,7 @@
 ## 파일명 규칙 
 ```
+tech-study-[주요기술]-[목적]
+
 tech-study-webflux-redis-reactive.md
 tech-study-kafka-streaming.md
 tech-study-elasticsearch-search.md
